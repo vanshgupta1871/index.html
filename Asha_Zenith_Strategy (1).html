@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asha Zenith FZCO | North Africa Market Strategy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 380px;
+            }
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: #e2e8f0;
+            transform: translateX(-50%);
+        }
+        
+        @media (max-width: 768px) {
+            .timeline-line {
+                left: 20px;
+            }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold tracking-tight">Asha Zenith FZCO</h1>
+                <p class="text-xs text-blue-200 uppercase tracking-wider">Part of GB International</p>
+            </div>
+            <div class="text-right hidden md:block">
+                <p class="text-sm font-semibold">Expansion Strategy Report</p>
+                <p class="text-xs text-blue-300">Maghreb & Frontier Markets 2026</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- Hero Section -->
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+            <div class="p-8 md:p-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-block px-4 py-1.5 bg-orange-100 text-orange-700 text-xs font-bold rounded-full mb-6">STRATEGIC PIVOT 2026</div>
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">
+                        From <span class="text-blue-700">Volume Trading</span> to <span class="text-orange-500">Regional Authority</span>
+                    </h2>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Asha Zenith FZCO is evolving. By leveraging our established logistics infrastructure in Dubai and our deep capital reserves, we are moving from spot trading to securing <strong>exclusive distribution rights</strong> for Honor and other premium mobile brands across the Maghreb.
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                            <span class="block text-3xl font-bold text-blue-900">45M</span>
+                            <span class="text-xs text-slate-500 font-semibold uppercase">Algeria TAM</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                            <span class="block text-3xl font-bold text-orange-600">18%</span>
+                            <span class="text-xs text-slate-500 font-semibold uppercase">MoM Growth</span>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100 col-span-2 sm:col-span-1">
+                            <span class="block text-3xl font-bold text-slate-800">Direct</span>
+                            <span class="text-xs text-slate-500 font-semibold uppercase">Logistics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="glass-card p-6 rounded-2xl shadow-sm">
+                        <h3 class="font-bold text-slate-800 mb-3 flex items-center">
+                            <span class="w-2 h-6 bg-blue-600 rounded-full mr-3"></span>
+                            The Honor Opportunity
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Following the Chinese New Year lag, Honor is seeking reliable partners for the Algerian market. Asha Zenith's consistent trading history provides the necessary data-proof to secure Tier-1 status.
+                        </p>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl shadow-sm border-orange-200 bg-orange-50/30">
+                        <h3 class="font-bold text-slate-800 mb-3 flex items-center">
+                            <span class="w-2 h-6 bg-orange-500 rounded-full mr-3"></span>
+                            Operational Readiness
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Our Dubai hub is currently processing 500+ units weekly for the open market. This "warm" supply chain is ready for immediate transition to official distribution stock.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Stats -->
+        <section>
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-slate-900">Territory Intelligence</h2>
+                <p class="text-slate-500">Demographic analysis of core expansion targets.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Algeria -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-green-500">
+                    <h3 class="font-bold text-lg mb-4">Algeria 🇩🇿</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between"><span>Population:</span><span class="font-bold text-slate-800">45.6M</span></div>
+                        <div class="flex justify-between"><span>Mobile Conn:</span><span class="font-bold text-blue-600">108%</span></div>
+                        <div class="mt-4 p-2 bg-green-50 text-green-700 text-xs rounded font-medium">Primary Focus Market</div>
+                    </div>
+                </div>
+                <!-- Morocco -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-red-500">
+                    <h3 class="font-bold text-lg mb-4">Morocco 🇲🇦</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between"><span>Population:</span><span class="font-bold text-slate-800">37.8M</span></div>
+                        <div class="flex justify-between"><span>Mobile Conn:</span><span class="font-bold text-blue-600">137%</span></div>
+                        <div class="mt-4 p-2 bg-red-50 text-red-700 text-xs rounded font-medium">High Retail Value</div>
+                    </div>
+                </div>
+                <!-- Libya -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-slate-900">
+                    <h3 class="font-bold text-lg mb-4">Libya 🇱🇾</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between"><span>Population:</span><span class="font-bold text-slate-800">6.9M</span></div>
+                        <div class="flex justify-between"><span>Mobile Conn:</span><span class="font-bold text-blue-600">178%</span></div>
+                        <div class="mt-4 p-2 bg-slate-100 text-slate-700 text-xs rounded font-medium">Multi-Device Market</div>
+                    </div>
+                </div>
+                <!-- Tunisia -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-red-400">
+                    <h3 class="font-bold text-lg mb-4">Tunisia 🇹🇳</h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between"><span>Population:</span><span class="font-bold text-slate-800">12.5M</span></div>
+                        <div class="flex justify-between"><span>Mobile Conn:</span><span class="font-bold text-blue-600">151%</span></div>
+                        <div class="mt-4 p-2 bg-orange-50 text-orange-700 text-xs rounded font-medium">Strategic Corridor</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts & Insights Grid -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Market Size vs Conn -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
+                <h3 class="text-lg font-bold mb-6 text-slate-800">Market Potential Index</h3>
+                <div class="chart-container">
+                    <canvas id="marketChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Insights Section (Replaces Performance Chart) -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm flex flex-col justify-center">
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        Brand Authority Gaps
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Algeria remains a highly fragmented market with limited official after-sales support. Securing official Honor status allows Asha Zenith to leverage a <strong>"Full Solution"</strong> model that competitors currently lack.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="p-6 bg-blue-50 rounded-2xl border border-blue-100">
+                        <span class="block text-2xl font-bold text-blue-700 mb-1">High Demand</span>
+                        <p class="text-xs text-blue-600 font-medium uppercase tracking-wider">Consumer Pull</p>
+                    </div>
+                    <div class="p-6 bg-orange-50 rounded-2xl border border-orange-100">
+                        <span class="block text-2xl font-bold text-orange-700 mb-1">Supply Vacuum</span>
+                        <p class="text-xs text-orange-600 font-medium uppercase tracking-wider">Market Inefficiency</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Share & Strategy -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+             <!-- Brand Doughnut -->
+             <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
+                <h3 class="text-lg font-bold mb-4 text-slate-800">Regional Brand Share</h3>
+                <div class="chart-container h-64">
+                    <canvas id="shareChart"></canvas>
+                </div>
+                <div class="mt-4 space-y-2">
+                    <div class="text-xs text-slate-500 italic">*Honor targeted to capture 15% of Mid-Range by Q4.</div>
+                </div>
+            </div>
+
+            <!-- Opportunity Matrix -->
+            <div class="lg:col-span-2 bg-slate-900 p-8 rounded-3xl text-white">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-lg font-bold">Strategic Opportunity Matrix</h3>
+                    <p class="text-xs text-slate-400">Reward vs. Complexity</p>
+                </div>
+                <div class="chart-container">
+                    <canvas id="opportunityMatrix"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="bg-white p-10 rounded-3xl border border-slate-100">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-900">Strategic Roadmap</h2>
+                <p class="text-slate-500 mt-2">The path to becoming a North African Distribution Giant.</p>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto">
+                <div class="timeline-line"></div>
+
+                <!-- Phase 1 -->
+                <div class="relative mb-12 flex items-center">
+                    <div class="hidden md:block w-1/2 pr-12 text-right">
+                        <span class="text-orange-600 font-bold text-sm">PHASE 1 (NOW)</span>
+                        <h4 class="text-xl font-bold text-slate-800">Market Warm-up</h4>
+                        <p class="text-sm text-slate-500 mt-2">Active open-market trading in Algeria. Building unit-sale history to validate capacity to global brand representatives.</p>
+                    </div>
+                    <div class="z-10 w-10 h-10 rounded-full bg-orange-500 border-4 border-white shadow flex items-center justify-center text-white font-bold">1</div>
+                    <div class="md:w-1/2 pl-12">
+                        <div class="md:hidden">
+                            <span class="text-orange-600 font-bold text-xs uppercase">Phase 1</span>
+                            <h4 class="font-bold text-slate-800">Market Warm-up</h4>
+                        </div>
+                        <ul class="text-xs space-y-2 text-slate-600 mt-2 md:mt-0">
+                            <li>• 500+ weekly trading units</li>
+                            <li>• Establishing L/C credit lines</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="relative mb-12 flex items-center">
+                    <div class="hidden md:block w-1/2"></div>
+                    <div class="z-10 w-10 h-10 rounded-full bg-blue-900 border-4 border-white shadow flex items-center justify-center text-white font-bold">2</div>
+                    <div class="w-full md:w-1/2 pl-12">
+                        <span class="text-blue-600 font-bold text-sm">PHASE 2 (Q2 2026)</span>
+                        <h4 class="text-xl font-bold text-slate-800">Official Status</h4>
+                        <p class="text-sm text-slate-500 mt-2">Transition to authorized distributorship for Honor in Algeria. Move from spot trading to contractual inventory management.</p>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="relative flex items-center">
+                    <div class="hidden md:block w-1/2 pr-12 text-right">
+                        <span class="text-blue-600 font-bold text-sm">PHASE 3 (2027+)</span>
+                        <h4 class="text-xl font-bold text-slate-800">Pan-Maghreb Reach</h4>
+                        <p class="text-sm text-slate-500 mt-2">Replicate Algerian model in Libya and Morocco. Explore Frontier markets (Syria/Yemen) for budget-tier dominance.</p>
+                    </div>
+                    <div class="z-10 w-10 h-10 rounded-full bg-slate-200 border-4 border-white shadow flex items-center justify-center text-slate-500 font-bold">3</div>
+                    <div class="md:w-1/2 pl-12 md:hidden">
+                        <span class="text-blue-600 font-bold text-xs uppercase">Phase 3</span>
+                        <h4 class="font-bold text-slate-800">Pan-Maghreb Reach</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Footer -->
+        <footer class="text-center pt-12 pb-16">
+            <div class="inline-block p-1 px-4 bg-slate-100 rounded-full text-slate-500 text-xs mb-6">CONFIDENTIAL INTERNAL DOCUMENT</div>
+            <h4 class="text-2xl font-bold text-slate-900">Vansh Gupta</h4>
+            <p class="text-slate-500">Director of Strategy | Asha Zenith FZCO</p>
+            <div class="flex justify-center space-x-6 mt-6">
+                <a href="https://gbintl.com/" class="text-blue-600 font-semibold hover:text-blue-800 transition">GB International</a>
+                <a href="https://www.linkedin.com/in/vansh-gupta-2b2280167/" class="text-blue-600 font-semibold hover:text-blue-800 transition">LinkedIn Profile</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        // Global Chart Defaults
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = '#94a3b8';
+
+        // 1. Market Connectivity Chart
+        new Chart(document.getElementById('marketChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Algeria', 'Morocco', 'Tunisia', 'Libya', 'Syria', 'Yemen'],
+                datasets: [
+                    {
+                        label: 'Population (M)',
+                        data: [45.6, 37.8, 12.5, 6.9, 23.2, 34.4],
+                        backgroundColor: '#cbd5e1',
+                        borderRadius: 8,
+                        yAxisID: 'y'
+                    },
+                    {
+                        type: 'line',
+                        label: 'Mobile Pen %',
+                        data: [108, 137, 151, 178, 85, 48],
+                        borderColor: '#f97316',
+                        backgroundColor: '#f97316',
+                        borderWidth: 3,
+                        pointBackgroundColor: '#fff',
+                        tension: 0.3,
+                        yAxisID: 'y1'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { position: 'bottom' } },
+                scales: {
+                    y: { title: { display: true, text: 'Pop (Millions)' }, grid: { display: false } },
+                    y1: { position: 'right', title: { display: true, text: 'Connection %' }, max: 200 }
+                }
+            }
+        });
+
+        // 2. Brand Share
+        new Chart(document.getElementById('shareChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Samsung', 'Xiaomi', 'Honor (Target)', 'Transsion', 'Others'],
+                datasets: [{
+                    data: [35, 25, 15, 15, 10],
+                    backgroundColor: ['#1e3a8a', '#f97316', '#3b82f6', '#10b981', '#f1f5f9'],
+                    borderWidth: 0,
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '70%',
+                plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, padding: 15 } } }
+            }
+        });
+
+        // 3. Opportunity Matrix (Bubble Chart)
+        new Chart(document.getElementById('opportunityMatrix'), {
+            type: 'bubble',
+            data: {
+                datasets: [
+                    { label: 'Algeria', data: [{ x: 85, y: 90, r: 25 }], backgroundColor: '#3b82f6' },
+                    { label: 'Libya', data: [{ x: 70, y: 95, r: 15 }], backgroundColor: '#f97316' },
+                    { label: 'Morocco', data: [{ x: 90, y: 70, r: 20 }], backgroundColor: '#10b981' },
+                    { label: 'Tunisia', data: [{ x: 60, y: 65, r: 12 }], backgroundColor: '#a855f7' },
+                    { label: 'Syria', data: [{ x: 30, y: 80, r: 10 }], backgroundColor: '#ef4444' }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { labels: { color: '#fff' } },
+                    tooltip: {
+                        callbacks: {
+                            label: (ctx) => `${ctx.dataset.label}: Reward ${ctx.raw.y}, Risk ${ctx.raw.x}`
+                        }
+                    }
+                },
+                scales: {
+                    x: { title: { display: true, text: 'Operational Complexity (Risk)', color: '#94a3b8' }, grid: { color: '#1e293b' }, min: 0, max: 100 },
+                    y: { title: { display: true, text: 'Strategic Reward', color: '#94a3b8' }, grid: { color: '#1e293b' }, min: 0, max: 100 }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
